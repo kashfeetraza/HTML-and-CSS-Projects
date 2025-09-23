@@ -105,7 +105,7 @@ nav{
 }
 .greybody{
     width: 100%;
-    height: 255vh;
+    height: 395vh;
     background-color: rgb(239, 239, 239);
 }
 .greypic{
@@ -187,11 +187,14 @@ nav{
     /* border: 1px solid black; */
 }
 .newsbox{
-    /* border: 1px solid black; */
     height: 80vh;
     display: flex;
     justify-content: center;
     column-gap: 15px;
+}
+.newimage1{
+    border: 1px solid rgb(192, 192, 192);
+
 }
 .imagetextnews{
     font-family: "Poppins", sans-serif;
@@ -230,7 +233,7 @@ nav{
 }
 
 .nenobaba p{
-    border: 1px solid red;
+    /* border: 1px solid red; */
     text-align: center;
     font-family: "Poppins", sans-serif;
     font-size: 28px;
@@ -244,12 +247,13 @@ nav{
 /* Grid  */
 
 .grid-container {
+    padding: 30px;
   display: grid;
   grid-template-columns: 48% 1fr 1fr; /* Big box takes 50%, other half splits into 2 equal columns */
   grid-template-rows: 360px 360px;   /* 2 rows of 360px each */
-  gap: 10px;                          /* spacing between boxes */
+  gap: 15px;                          /* spacing between boxes */
   height: 750px;    
-  border: 2px solid black;                   /* total height */
+  /* border: 2px solid black;    */
 }
 
 /* Big Box Styling */
@@ -257,10 +261,12 @@ nav{
   grid-row: 1 / span 2; /* Spans both rows vertically */
   grid-column: 1 / 2;   /* Stays in first column */
   background-color: #ffffff;
-  color: white;
+  color: rgb(0, 0, 0);
   display: flex;
-  align-items: center;
-  justify-content: center;
+  /* flex-direction: column;        */
+           /* total height */
+  /* align-items: center; */
+  /* justify-content: center; */
   font-size: 24px;
   font-weight: bold;
   border-radius: 8px;
@@ -268,13 +274,122 @@ nav{
 
 /* Small Boxes Styling */
 .small {
-  background-color: #2ecc71;
-  color: white;
+  background-color: #ffffff;
+  color: rgb(0, 0, 0);
   display: flex;
-  align-items: center;
+  /* align-items: center; */
   justify-content: center;
   font-size: 18px;
   font-weight: 500;
   border-radius: 8px;
   height: 100%; /* Each small box perfectly fills its cell */
+}
+
+
+
+
+
+
+
+
+
+.bigtvimage{
+    /* border: 1px solid black; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.bigtvtext{
+    color: black;
+}
+.bigtvimage h3{
+       font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    padding: 70px 20px 20px 20px;
+}
+.bigtvimage p{
+    padding: 10px 20px 30px 20px;
+       font-family: "Poppins", sans-serif;
+    font-size: 12px;
+    font-weight: 200;
+    color: rgb(194, 194, 194);
+}
+.bigtvimage button{
+       font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    background-color: black;
+    color: white;
+    /* border: 1px solid black; */
+    width: 132px;
+    height: 36px;
+    border-radius: 50px;
+    text-align: center;
+    align-items: center;
+    padding: auto;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.smalltvimage{
+    /* border: 1px solid black; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /* position: relative; */
+}
+
+.bigtvtext{
+    color: black;
+}
+.smalltvimage h3{
+    padding: 10px;
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    text-align: center;
+    /* padding: 70px 20px 20px 20px; */
+}
+.smalltvimage p{
+    text-align: center;
+    padding: 0px 10px;
+    /* padding: 10px 20px 30px 20px; */
+    padding-bottom: 15px;
+       font-family: "Poppins", sans-serif;
+    font-size: 12px;
+    font-weight: 400;
+    color: rgb(194, 194, 194);
+}
+.smalltvimage button{
+       font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    background-color: black;
+    color: white;
+    /* border: 1px solid black; */
+    width: 132px;
+    height: 36px;
+    border-radius: 50px;
+    text-align: center;
+    align-items: center;
+    border: transparent;
+    /* padding: auto; */
 }
